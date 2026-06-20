@@ -1,0 +1,31 @@
+{
+  "name": "wurk-job-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "create:paid": "tsx create_paid_job.ts",
+    "create:siwx": "tsx create_siwx_job.ts",
+    "typecheck": "tsc --noEmit",
+    "test:integration": "tsx integration.test.ts",
+    "test": "npm run typecheck && npm run test:integration"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@scure/base": "^2.2.0",
+    "@solana/kit": "^6.9.0",
+    "@x402/core": "^2.14.0",
+    "@x402/extensions": "^2.14.0",
+    "@x402/fetch": "^2.14.0",
+    "@x402/svm": "^2.14.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3"
+  }
+}

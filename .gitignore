@@ -1,0 +1,45 @@
+# Secrets and local environment
+.env
+.env.*
+.evn
+.evn.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build and generated output
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime/cache files
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+tmp/
+temp/
+
+# Local Solana/key material
+*.keypair.json
+*.secret.json
+id.json
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
